@@ -1,4 +1,4 @@
-Welcome to the myewheel.org wiki!
+Welcome to the Generic Electric Unicycle wiki!
 
 [Controller](Controllers)
 
